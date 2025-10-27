@@ -7,11 +7,21 @@ O projeto foi criado para demonstrar **boas práticas modernas de front-end**, *
 
 ## 🎬 **Prévia do Projeto**
 
-<div align="center">
-  <h3>🎥 Demonstração do Projeto</h3>
   <p>
     <em>Veja o fluxo completo de login → catálogo → checkout → pagamento em ação.</em>
   </p>
+
+<div align="center">
+  <h3>
+  💻 Para acessar a demo hospedada na vercel, clique no link abaixo:
+  </h3>
+
+➡️ **[Acesse a Demo ao Vivo](https://e-commerce-desafio.vercel.app/)**
+
+</div>
+
+<div align="center">
+  <h3>🎥 Demonstração do Projeto por video</h3>
 
 ➡️ **[Assista ao vídeo no YouTube](https://youtu.be/rbQiTLtaFlU)**
 
