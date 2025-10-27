@@ -88,6 +88,16 @@ O sistema de autenticação foi totalmente movido para o **lado do servidor**, g
 - O cliente sincroniza o estado com o **Zustand** via `AuthInitializer`;
 - Usuários não logados são redirecionados automaticamente para `/login`.
 
+### ⚠️ Limitações (importante para avaliadores)
+
+Este projeto é **100% mock**, sem banco de dados real. Em ambientes **serverless** (como a Vercel), cada instância do servidor possui sua **própria memória isolada**.
+
+- **Cold starts**, **redeploys** ou **requisições feitas em diferentes regiões** podem “resetar” o `Map` em memória.
+- Como resultado, o cookie de sessão (`session`) pode continuar existindo, mas o **cadastro do usuário** pode ter sido perdido.
+- Nesses casos, o login pode falhar exibindo **"Usuário não encontrado"**, mesmo que o usuário já tenha se registrado antes.
+
+> 💡 Em ambiente **local (dev)** isso **não acontece**, pois há apenas um processo ativo — os cadastros permanecem na memória enquanto o servidor estiver rodando. Ao reiniciar o servidor, os dados são apagados, o que é **comportamento esperado** para um ambiente mock.
+
 ---
 
 ## 💳 **Checkout Simulado**
