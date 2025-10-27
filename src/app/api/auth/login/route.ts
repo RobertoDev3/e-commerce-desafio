@@ -3,11 +3,7 @@ import { db } from '@/lib/db';
 import { verifyPassword } from '@/lib/password';
 import { createSessionCookie } from '@/lib/session';
 import { z } from 'zod';
-
-const loginSchema = z.object({
-  email: z.email(),
-  password: z.string().min(4),
-});
+import { loginSchema } from '@/lib/schemas/auth';
 
 export async function POST(req: Request) {
   try {

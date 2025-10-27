@@ -4,12 +4,7 @@ import { createSessionCookie } from '@/lib/session';
 import { z } from 'zod';
 import crypto from 'node:crypto';
 import { hashPassword } from '@/lib/password';
-
-const signupSchema = z.object({
-  name: z.string().min(2),
-  email: z.email(),
-  password: z.string().min(4),
-});
+import { signupSchema } from '@/lib/schemas/auth';
 
 export async function POST(req: Request) {
   try {

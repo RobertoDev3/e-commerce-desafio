@@ -93,7 +93,7 @@ export default function CheckoutPage() {
   const handleContinueFromStep2 = () => {
     if (!user) {
       toast.error('Você precisa estar logado para continuar.');
-      router.push('/login');
+      router.replace('/login');
       return;
     }
     const result = NameEmailSchema.safeParse(nameEmail);
@@ -114,7 +114,7 @@ export default function CheckoutPage() {
   const handleContinueFromStep3 = () => {
     if (!user) {
       toast.error('Você precisa estar logado para continuar.');
-      router.push('/login');
+      router.replace('/login');
       return;
     }
     if (method !== 'card') {
@@ -139,7 +139,7 @@ export default function CheckoutPage() {
   const handleConfirm = async () => {
     if (!user) {
       toast.error('Você precisa estar logado para continuar.');
-      router.push('/login');
+      router.replace('/login');
       return;
     }
     setProcessing(true);

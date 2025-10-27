@@ -1,8 +1,7 @@
 'use client';
 
-import { useSearchParams, useRouter } from 'next/navigation';
-import { z } from 'zod';
-import { useEffect, useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { useEffect, useRef, useState } from 'react';
 import {
   Card,
   CardContent,
@@ -20,19 +19,13 @@ import {
   TooltipTrigger,
 } from '@/components/ui/tooltip';
 import { useAuth } from '@/store/auth';
+import { loginSchema, signupSchema } from '@/lib/schemas/auth';
 
-const signupSchema = z.object({
-  name: z.string().min(2, 'Nome muito curto'),
-  email: z.email('E-mail inválido'),
-  password: z.string().min(4, 'Senha muito curta'),
-});
-
-const loginSchema = z.object({
-  email: z.email('E-mail inválido'),
-  password: z.string().min(1, 'Informe a senha'),
-});
-
-export default function LoginPage() {
+export default function LoginPage({
+  unauthorized = false,
+}: {
+  unauthorized?: boolean;
+}) {
   const router = useRouter();
   const login = useAuth(s => s.login);
   const register = useAuth(s => s.register);
@@ -40,15 +33,23 @@ export default function LoginPage() {
   const [signup, setSignup] = useState({ name: '', email: '', password: '' });
   const [signin, setSignin] = useState({ email: '', password: '' });
   const [passwordVisible, setPasswordVisible] = useState(false);
-  const params = useSearchParams();
 
+  const shownRef = useRef(false);
   useEffect(() => {
-    if (params.get('error') === 'unauthorized') {
+    const isUnauthorized =
+      typeof window !== 'undefined' &&
+      new URLSearchParams(window.location.search).get('error') ===
+        'unauthorized';
+
+    if (isUnauthorized && !shownRef.current) {
+      shownRef.current = true;
       toast.error('Você precisa estar logado para acessar essa página.');
     }
-  }, [params]);
+  }, []);
 
   const onSignup = async () => {
+    const parsed = signupSchema.safeParse(signup);
+    if (!parsed.success) return toast.error(parsed.error.issues[0].message);
     const res = await register(signup);
     if (!res.ok) {
       toast.error(res.error ?? 'Erro ao cadastrar');
