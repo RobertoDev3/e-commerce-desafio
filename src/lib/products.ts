@@ -1,0 +1,27 @@
+export type Product = { id: string; name: string; price: number };
+export const products: Product[] = [
+  {
+    id: 'p1',
+    name: 'Camiseta Dev',
+    price: 7990,
+  },
+  { id: 'p2', name: 'Caneca React', price: 4990 },
+  { id: 'p3', name: 'Adesivo Next', price: 990 },
+  { id: 'p4', name: 'Boné Tailwind', price: 6990 },
+  { id: 'p5', name: 'Mochila JS', price: 12990 },
+  { id: 'p6', name: 'Sticker Git', price: 290 },
+  { id: 'p7', name: 'Livro Desenvolvimento', price: 4590 },
+  { id: 'p8', name: 'Capa para Celular', price: 3990 },
+  { id: 'p9', name: 'Mouse Gamer', price: 8990 },
+  { id: 'p10', name: 'Teclado Mecânico', price: 14990 },
+  { id: 'p11', name: 'Copo Térmico', price: 2590 },
+  { id: 'p12', name: 'Mousepad XL', price: 1990 },
+  { id: 'p13', name: 'Cachecol Dev', price: 3590 },
+  { id: 'p14', name: 'Adesivo CSS', price: 490 },
+  { id: 'p15', name: 'Bolsa Tiracolo', price: 7490 },
+  { id: 'p16', name: 'Chaveiro Dev', price: 690 },
+  { id: 'p17', name: 'Fone Bluetooth', price: 9990 },
+  { id: 'p18', name: 'Caderno Dev', price: 1890 },
+  { id: 'p19', name: 'Suporte Notebook', price: 3290 },
+  { id: 'p20', name: 'Luminária LED', price: 5590 },
+];
