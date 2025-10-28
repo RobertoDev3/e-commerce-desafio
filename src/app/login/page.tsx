@@ -1,6 +1,6 @@
 'use client';
 
-import { useRouter, useSearchParams } from 'next/navigation';
+import { useRouter } from 'next/navigation';
 import { useEffect, useMemo, useRef, useState, useCallback } from 'react';
 import {
   Card,
@@ -27,7 +27,6 @@ type FieldErrorMap = Partial<Record<keyof FormState, string>>;
 
 export default function LoginPage() {
   const router = useRouter();
-  const searchParams = useSearchParams();
 
   const authenticate = useAuth(store => store.login);
   const registerUser = useAuth(store => store.register);
@@ -45,12 +44,16 @@ export default function LoginPage() {
 
   const unauthorizedToastShownRef = useRef(false);
   useEffect(() => {
-    const isUnauthorized = searchParams.get('error') === 'unauthorized';
+    if (typeof window === 'undefined') return;
+
+    const params = new URLSearchParams(window.location.search);
+    const isUnauthorized = params.get('error') === 'unauthorized';
+
     if (isUnauthorized && !unauthorizedToastShownRef.current) {
       unauthorizedToastShownRef.current = true;
       toast.error('Você precisa estar logado para acessar essa página.');
     }
-  }, [searchParams]);
+  }, []);
 
   const activeSchema = useMemo(
     () => (mode === 'signup' ? signupSchema : loginSchema),
