@@ -1,7 +1,6 @@
 import { NextResponse } from 'next/server';
 import { db } from '@/lib/db';
 import { createSessionCookie } from '@/lib/session';
-import { z } from 'zod';
 import crypto from 'node:crypto';
 import { hashPassword } from '@/lib/password';
 import { signupSchema } from '@/lib/schemas/auth';
@@ -36,7 +35,7 @@ export async function POST(req: Request) {
     });
 
     return NextResponse.json({ ok: true });
-  } catch (e) {
+  } catch {
     return NextResponse.json(
       { ok: false, error: 'Erro inesperado.' },
       { status: 500 },

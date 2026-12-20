@@ -46,5 +46,5 @@ export const formatCardNumber = (v: string) =>
 export const formatExpiry = (v: string) => {
   const d = onlyDigits(v).slice(0, 4);
   if (d.length <= 2) return d;
-  return d.slice(0, 2) + '/' + d.slice(2);
+  return `${d.slice(0, 2)}/${d.slice(2)}`;
 };

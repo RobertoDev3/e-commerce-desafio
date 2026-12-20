@@ -2,7 +2,6 @@ import { NextResponse } from 'next/server';
 import { db } from '@/lib/db';
 import { verifyPassword } from '@/lib/password';
 import { createSessionCookie } from '@/lib/session';
-import { z } from 'zod';
 import { loginSchema } from '@/lib/schemas/auth';
 
 export async function POST(req: Request) {
