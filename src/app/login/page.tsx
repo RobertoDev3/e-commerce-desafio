@@ -153,26 +153,28 @@ export default function LoginPage() {
   );
 
   return (
-    <section className='mx-auto max-w-md space-y-4'>
-      <div className='flex gap-2'>
+    <section className='mx-auto max-w-md space-y-4 py-4 sm:py-8'>
+      <div className='bg-muted grid grid-cols-2 gap-1 rounded-xl p-1'>
         <Button
           onClick={() => handleModeChange('signup')}
-          variant={mode === 'signup' ? 'default' : 'outline'}
+          variant={mode === 'signup' ? 'default' : 'ghost'}
+          aria-pressed={mode === 'signup'}
         >
           Criar conta
         </Button>
         <Button
           onClick={() => handleModeChange('login')}
-          variant={mode === 'login' ? 'default' : 'outline'}
+          variant={mode === 'login' ? 'default' : 'ghost'}
+          aria-pressed={mode === 'login'}
         >
           Entrar
         </Button>
       </div>
 
-      <Card>
+      <Card className='rounded-2xl'>
         <form onSubmit={handleSubmit} noValidate>
           <CardHeader>
-            <h1 className='text-2xl font-semibold'>
+            <h1 className='text-2xl font-bold tracking-tight'>
               {mode === 'signup' ? 'Criar conta' : 'Entrar'}
             </h1>
             {mode === 'signup' ? (
