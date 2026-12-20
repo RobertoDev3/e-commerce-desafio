@@ -1,0 +1,27 @@
+# Créditos das imagens
+
+Todas as fotos de produto e do banner vêm do [Pixabay](https://pixabay.com) e são usadas sob a [Pixabay Content License](https://pixabay.com/service/license-summary/) (uso comercial permitido, atribuição não obrigatória). Os arquivos foram redimensionados e convertidos para WebP; alguns foram recortados.
+
+| Arquivo                                      | Uso                      | Fonte   | Autor              | Licença                 | Link                                                                                       |
+| -------------------------------------------- | ------------------------ | ------- | ------------------ | ----------------------- | ------------------------------------------------------------------------------------------ |
+| `public/products/camiseta-dev.webp`          | Camiseta Dev             | Pixabay | T-Shirtbedrucken   | Pixabay Content License | [página da foto](https://pixabay.com/photos/t-shirt-white-t-shirt-t-shirt-mockup-9611374/) |
+| `public/products/caneca-react.webp`          | Caneca React             | Pixabay | JMstudiopro        | Pixabay Content License | [página da foto](https://pixabay.com/photos/coffee-cup-spoon-mug-cup-of-coffee-6571884/)   |
+| `public/products/adesivo-next.webp`          | Adesivo Next             | Pixabay | va703b             | Pixabay Content License | [página da foto](https://pixabay.com/photos/sticker-scrapbooking-diy-craft-4943158/)       |
+| `public/products/bone-tailwind.webp`         | Boné Tailwind            | Pixabay | isay777            | Pixabay Content License | [página da foto](https://pixabay.com/photos/blue-work-cap-man-job-876999/)                 |
+| `public/products/mochila-js.webp`            | Mochila JS               | Pixabay | Sorbyphoto         | Pixabay Content License | [página da foto](https://pixabay.com/photos/backpacker-mountains-panorama-772991/)         |
+| `public/products/sticker-git.webp`           | Sticker Git              | Pixabay | athree23           | Pixabay Content License | [página da foto](https://pixabay.com/photos/yellow-smiley-evil-emoji-3655657/)             |
+| `public/products/livro-desenvolvimento.webp` | Livro Desenvolvimento    | Pixabay | Kranich17          | Pixabay Content License | [página da foto](https://pixabay.com/photos/book-pages-flight-read-flying-8664639/)        |
+| `public/products/capa-para-celular.webp`     | Capa para Celular        | Pixabay | cocojorden         | Pixabay Content License | [página da foto](https://pixabay.com/photos/telephone-cellular-telephone-3070738/)         |
+| `public/products/mouse-gamer.webp`           | Mouse Gamer              | Pixabay | rezwanahmed        | Pixabay Content License | [página da foto](https://pixabay.com/photos/mouse-rgb-colorful-computer-laptop-7386247/)   |
+| `public/products/teclado-mecanico.webp`      | Teclado Mecânico         | Pixabay | tianya1223         | Pixabay Content License | [página da foto](https://pixabay.com/photos/keyboard-technology-office-internet-4759502/)  |
+| `public/products/copo-termico.webp`          | Copo Térmico             | Pixabay | Ballart            | Pixabay Content License | [página da foto](https://pixabay.com/photos/housewares-sport-daily-life-health-7305310/)   |
+| `public/products/mousepad-xl.webp`           | Mousepad XL              | Pixabay | StockSnap          | Pixabay Content License | [página da foto](https://pixabay.com/photos/apple-mouse-keyboard-table-office-2573414/)    |
+| `public/products/cachecol-dev.webp`          | Cachecol Dev             | Pixabay | StockSnap          | Pixabay Content License | [página da foto](https://pixabay.com/photos/blanket-scarf-cold-cloth-table-2593141/)       |
+| `public/products/adesivo-css.webp`           | Adesivo CSS              | Pixabay | webandi            | Pixabay Content License | [página da foto](https://pixabay.com/photos/plate-glass-dinner-plate-cover-3080633/)       |
+| `public/products/bolsa-tiracolo.webp`        | Bolsa Tiracolo           | Pixabay | chansoncyril       | Pixabay Content License | [página da foto](https://pixabay.com/photos/bag-leather-grey-man-2146933/)                 |
+| `public/products/chaveiro-dev.webp`          | Chaveiro Dev             | Pixabay | Anestiev           | Pixabay Content License | [página da foto](https://pixabay.com/photos/keys-home-door-keys-house-estate-2070722/)     |
+| `public/products/fone-bluetooth.webp`        | Fone Bluetooth           | Pixabay | StockSnap          | Pixabay Content License | [página da foto](https://pixabay.com/photos/headphones-music-song-foam-black-2588056/)     |
+| `public/products/caderno-dev.webp`           | Caderno Dev              | Pixabay | StartupStockPhotos | Pixabay Content License | [página da foto](https://pixabay.com/photos/desk-laptop-notebook-pen-workspace-593327/)    |
+| `public/products/suporte-notebook.webp`      | Suporte Notebook         | Pixabay | Riekus             | Pixabay Content License | [página da foto](https://pixabay.com/photos/laptop-desk-office-workspace-6332543/)         |
+| `public/products/luminaria-led.webp`         | Luminária LED            | Pixabay | Michi-Nordlicht    | Pixabay Content License | [página da foto](https://pixabay.com/photos/big-and-small-contradictory-contrast-3240055/) |
+| `public/products/hero.webp`                  | Banner da página inicial | Pixabay | anonima2020        | Pixabay Content License | [página da foto](https://pixabay.com/photos/desktop-computer-work-space-5636733/)          |

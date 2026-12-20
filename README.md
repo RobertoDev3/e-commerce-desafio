@@ -11,6 +11,10 @@ O projeto foi criado para demonstrar **boas práticas modernas de front-end**, *
     <em>Veja o fluxo completo de login → catálogo → checkout → pagamento em ação.</em>
   </p>
 
+<p align="center">
+  <img src="docs/capa.png" alt="Página inicial da blueStore com banner, benefícios e categorias" width="900" />
+</p>
+
 <div align="center">
   <h3>
   💻 Para acessar a demo hospedada na vercel, clique no link abaixo:
@@ -50,7 +54,9 @@ O projeto foi criado para demonstrar **boas práticas modernas de front-end**, *
 src/
  ├─ app/
  │   ├─ layout.tsx            → Layout raiz (AuthInitializer, Nav, Toaster)
- │   ├─ page.tsx              → Página inicial
+ │   ├─ page.tsx              → Página inicial (banner, categorias e destaques)
+ │   ├─ catalog/              → Catálogo com filtro por categoria e ordenação
+ │   ├─ cart/                 → Carrinho com miniaturas e resumo do pedido
  │   ├─ login/                → Página de login
  │   ├─ checkout/             → Rota protegida (verificação server-side)
  │   └─ ...
@@ -58,11 +64,13 @@ src/
  ├─ components/
  │   ├─ ui/                   → Botões, Inputs, Cards, Stepper etc. (Shadcn)
  │   ├─ nav.tsx               → Navbar com login/logout
+ │   ├─ product-card.tsx      → Card de produto com foto, categoria e compra
  │   └─ auth-initializer.tsx  → Sincroniza sessão do servidor com Zustand
  │
  ├─ lib/
  │   ├─ session.ts            → Autenticação e sessão server-side (cookies HTTP)
- │   ├─ mockApi.ts            → Simulação de pagamentos e produtos
+ │   ├─ mockApi.ts            → Simulação de pagamentos
+ │   ├─ products.ts           → Produtos, categorias, fotos e descrições
  │   └─ schemas/              → Schemas de validação (Zod)
  │
  ├─ store/
@@ -74,8 +82,22 @@ src/
  │   └─ globals.css           → Tailwind + variáveis de tema
  │
  └─ public/
-     └─ images/               → Logos e imagens
+     └─ products/             → Fotos dos produtos em WebP (Pixabay)
 ```
+
+---
+
+## **Vitrine e Catálogo**
+
+- Página inicial com banner, faixa de benefícios, atalhos por categoria e produtos em destaque;
+- Catálogo com **filtro por categoria** (vestuário, acessórios, periféricos e papelaria) e **ordenação por preço**, ambos guardados na URL (`/catalog?categoria=perifericos&ordem=menor-preco`), então dá para compartilhar o link já filtrado;
+- Cards com foto, categoria e descrição; no desktop a foto ganha um zoom leve e o botão de compra aparece no hover (em telas touch o botão fica sempre visível);
+- Miniaturas dos produtos no carrinho, no resumo e na revisão do checkout;
+- Imagens servidas com `next/image` a partir de arquivos WebP otimizados.
+
+### Fotos
+
+As fotos dos produtos e do banner são do banco de imagens gratuito [Pixabay](https://pixabay.com), usadas sob a Pixabay Content License (uso comercial permitido, sem atribuição obrigatória). Autor e link de cada foto estão em [`CREDITOS.md`](CREDITOS.md).
 
 ---
 
@@ -156,6 +178,8 @@ npm run dev
 
 # Acesse: http://localhost:3000
 ```
+
+> Não há conta de teste fixa: os usuários ficam em memória. Use **Criar conta** na tela de login antes de ir para o checkout. Defina `AUTH_SECRET` no arquivo `.env` (qualquer texto longo e aleatório).
 
 ---
 
